@@ -6,3 +6,4 @@ All of this has opened the door to a community eager to contribute to this world
 
 ![image](https://github.com/user-attachments/assets/eb00a757-75e9-4b5c-a8d4-c9a6555ac553)
 
+[Video Installation](https://www.youtube.com/watch?v=dk0FfiPiuRw)
