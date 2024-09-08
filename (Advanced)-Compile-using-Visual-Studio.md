@@ -1,6 +1,6 @@
-## Advanced Module Creation Guide
+This guide is intended for advanced users who want to create more complex modules and work directly with Visual Studio. 
 
-This guide is intended for advanced users who want to create more complex modules and work directly with Visual Studio. The main difference compared to using the Script Creation tool lies in the limitations regarding project dependencies. For simple and small-scale projects, Script Creation is often sufficient. However, when dealing with more complex tasks—such as incorporating NuGet packages or additional dependencies and structuring classes—this method may fall short.
+The main difference compared to using the Script Creation tool lies in the limitations regarding project dependencies. For simple and small-scale projects, Script Creation is often sufficient. However, when dealing with more complex tasks—such as incorporating NuGet packages or additional dependencies and structuring classes—this method may fall short.
 
 For this approach, it is highly recommended to download the **WIGUx Samples**. Not only will these samples provide valuable ideas for your project, but they also offer an ideal initial infrastructure to help you get started quickly.
 
