@@ -1,10 +1,10 @@
-# (Avanzado) Compile using Visual Studio
+## Advanced Module Creation Guide
 
-This guide is for advanced users who wants create more complex modules, and directly working thought Visual Studio, la mayor diferencia con respeto utilizar Script Creation es una limitación en las dependencias que se utilizan en el proyecto, donde para proyectos simples y corto alcance es más que suficiente pero en el momento que queremos hacer algo más complejo puede ser no suficiente (por ejemplo el uso de nugets o uso de otras dependencias y estructura de clases).
+This guide is intended for advanced users who want to create more complex modules and work directly with Visual Studio. The main difference compared to using the Script Creation tool lies in the limitations regarding project dependencies. For simple and small-scale projects, Script Creation is often sufficient. However, when dealing with more complex tasks—such as incorporating NuGet packages or additional dependencies and structuring classes—this method may fall short.
 
-Para este método lo ideal es descargar los samples de WIGU, además que te darán muchas ideas para tu proyecto te dan una infraestructura inicial ideal para empezar.
+For this approach, it is highly recommended to download the **WIGUx Samples**. Not only will these samples provide valuable ideas for your project, but they also offer an ideal initial infrastructure to help you get started quickly.
 
-Will walk you through building your solution, creating a custom module for EmuVR, and associating it with a UGC (User-Generated Content) file.
+This guide will take you through building your solution, creating a custom module for EmuVR, and associating it with a UGC (User-Generated Content) file.
 
 ## Table of Contents
 - [Building the Solution](#building-the-solution)
