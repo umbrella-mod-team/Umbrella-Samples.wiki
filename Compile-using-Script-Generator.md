@@ -114,19 +114,55 @@ This guide provides instructions on setting up a Unity project for creating UGC 
 
 3. Press `PLAY` to test:
 
-<img width="291" alt="image" src="https://github.com/user-attachments/assets/00ba8982-31d1-4151-adf4-cfc1351207fc">
+![image](https://github.com/user-attachments/assets/1fcfb55c-a60f-4f51-8859-c17d589b4979)
 
-   - The capsule should fall onto the plane, stopped by its RigidBody and the floor.
-   
-<img width="425" alt="image" src="https://github.com/user-attachments/assets/44c73e18-50a7-4231-9587-29d75df38fbf">
+We see that the object falls towards the ground (thanks to the new RigidBody) and this in turn is stopped by our ground plane.
 
+Now we edit the top 3 fields:
+Click en Create prefab asset
+
+![image](https://github.com/user-attachments/assets/209bd9d8-e413-4a73-96ac-748a1a739ebc)
+
+And choose the folder where we want to export the UGC
+
+![image](https://github.com/user-attachments/assets/08390ade-4c03-4827-9546-e6410550024f)
+![image](https://github.com/user-attachments/assets/8fe49017-d514-40ca-8476-1a07f819189e)
+
+We highly recommend C:\EmuVR\Custom\UGC\ (wherever the installation is).
+![image](https://github.com/user-attachments/assets/eefec221-0914-47c4-9062-7d507f3eecec)
+
+Now yes, “Export UGC” and our UGC is created with the name we gave it (Cucumber) and an added value (_5c751a26).
+
+We shouldn't do any change.
+
+![image](https://github.com/user-attachments/assets/9aac7526-6958-4687-ac17-c9f0d438617a)
+
+If we now open EmuVR on our headset we will see that we have a nice green cucumber to select, available in our room.
+
+![image](https://github.com/user-attachments/assets/c03045dd-bab7-4c90-9b17-2c38ffb710ce)
+
+Now let's get to the interesting part, the scripts, which broadly speaking are what gives life to the objects.
+
+Suppose we want to make this cucumber change color every second...
+
+With the cucumber selected we click “Add Component” and in the search box we write the name of the script that we are going to create. Since that element does not exist, Unity interprets that we want to create a new script
+
+![image](https://github.com/user-attachments/assets/070aac32-aab2-4956-b1d2-ecd1acea55da)
 
 ### Creating a New Script
 
 1. Select the capsule and click `[Add Component]`.
 2. In the search box, type the script name (e.g., `CambiaColor`). Since it doesn't exist, Unity will prompt you to create a new script.
+![image](https://github.com/user-attachments/assets/8c542874-def9-4930-a1ee-775e38e11650)
+
 3. Click `New Script`, then `Create and Add`.
+![image](https://github.com/user-attachments/assets/5ad89912-6080-46d3-a3ad-36be96682c9a)
+
 4. The script will be added to the Inspector, and a new file will be created in the `Assets` folder.
+![image](https://github.com/user-attachments/assets/82500f31-d872-4ff1-9a9d-d0117385e69d)
+![image](https://github.com/user-attachments/assets/b5ae6ebe-82ef-489b-898e-cd7fdc99fea7)
+
+5. Double click on the script to open it and edit it (recommended with Visual Studio) and this is the structure of the newly created script:
 
 ### Editing the Script
 
