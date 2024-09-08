@@ -28,3 +28,5 @@ However, this alone is not enough. WIGUx needs to know which UGCs (objects or ro
 <img width="556" alt="image" src="https://github.com/user-attachments/assets/e0c934f0-971d-4bba-8f22-6fb9f704904f">
 
 7. Click save and we are ready to go!
+
+<img width="525" alt="image" src="https://github.com/user-attachments/assets/fc1ceb56-54f4-4d84-8e44-e63cf38fb44f">
