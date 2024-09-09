@@ -113,32 +113,31 @@ This guide provides instructions on setting up a Unity project for creating UGC 
 <img width="363" alt="image" src="https://github.com/user-attachments/assets/fdada3bd-148a-40dc-8f70-4e83e97c10bc">
 
 3. Press `PLAY` to test:
-
 ![image](https://github.com/user-attachments/assets/1fcfb55c-a60f-4f51-8859-c17d589b4979)
 
-We see that the object falls towards the ground (thanks to the new RigidBody) and this in turn is stopped by our ground plane.
+We see that the object falls to the ground (thanks to the newly added RigidBody) and is stopped by our ground plane.
 
-Now we edit the top 3 fields:
-Click en Create prefab asset
+Now, we edit the top 3 fields:
+Click on **Create prefab asset**.
 
 ![image](https://github.com/user-attachments/assets/209bd9d8-e413-4a73-96ac-748a1a739ebc)
 
-And choose the folder where we want to export the UGC
+Then, choose the folder where we want to export the UGC.
 
 ![image](https://github.com/user-attachments/assets/08390ade-4c03-4827-9546-e6410550024f)
 ![image](https://github.com/user-attachments/assets/8fe49017-d514-40ca-8476-1a07f819189e)
 
-We highly recommend C:\EmuVR\Custom\UGC\ (wherever the installation is).
+We highly recommend using `C:\EmuVR\Custom\UGC\` (or wherever your installation is located).
 
 ![image](https://github.com/user-attachments/assets/eefec221-0914-47c4-9062-7d507f3eecec)
 
-Now yes, “Export UGC” and our UGC is created with the name we gave it (Cucumber) and an added value (_5c751a26).
+Now, click "Export UGC" and your UGC will be created with the name you gave it (e.g., Cucumber) along with an additional value (_5c751a26).
 
-We shouldn't do any change.
+We shouldn’t make any changes.
 
 ![image](https://github.com/user-attachments/assets/9aac7526-6958-4687-ac17-c9f0d438617a)
 
-If we now open EmuVR on our headset we will see that we have a nice green cucumber to select, available in our room.
+If we now open EmuVR on our headset, we will see a nice green cucumber available to select in our room.
 
 ![image](https://github.com/user-attachments/assets/c03045dd-bab7-4c90-9b17-2c38ffb710ce)
 
@@ -211,11 +210,13 @@ Once we save the changes to our code and press `PLAY` in Unity, we can observe t
 
 ---
 
-## Exporting to WIGUx
+## Porting the code to WIGUx
 
-Now, what’s the difference between using the script in Unity and exporting it to WIGUx? 
+Ahora tenemos nuestro código funcionando en Unity, pero este proyecto no es compatible con WIGUx, para facilitar el proceso hemos creado una herramienta que utilizará el script que hayamos creado y generará un ensamblado (.dll) en la carpeta de EMUVR\WIGUx\modules que WIGUx sabrá interpretar en la carga inicial.
 
-The key point is that **UGC cannot have any associated script files** when exported. Including scripts will cause the UGC to misbehave and fail to load properly in EmuVR. 
+It’s important to understand that this method has a significant advantage in its ease of testing, as it works just like developing a game directly in Unity. However, the downside is that you won’t have access to EmuVR or WIGUx APIs, which could be a limitation in more advanced module scenarios. If this applies to your case, we recommend checking out the section on **Building with Visual Studio**.
+
+Additionally, note that before generating the UGC, you must remove any custom scripts associated with it. Including scripts will cause the UGC to malfunction and fail to load properly in EmuVR.
 
 ### Next Step: Removing the Script
 
